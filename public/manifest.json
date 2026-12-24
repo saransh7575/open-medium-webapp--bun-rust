@@ -1,0 +1,19 @@
+{
+  "id": "/",
+  "name": "OpenMedium — Human Stories & Ideas",
+  "short_name": "OpenMedium",
+  "description": "Fast editorial reading and writing platform powered by SQLite and binary WebSocket RPC.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "theme_color": "#F7F4ED",
+  "background_color": "#F7F4ED",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Medium",
+  "description": "A fast, editorial reading and publishing platform powered by SQLite, binary WebSocket RPC, Bun builds, and exportable Rust and Compose Multiplatform source code.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
